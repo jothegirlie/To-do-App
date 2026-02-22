@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=add_2,folder_open,post_add" />
+
+
+
+    <link rel="stylesheet" href="84bb4fc080631c2605f1.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Bungee&family=Changa+One:ital@0;1&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Fjalla+One&family=Inconsolata:wdth,wght@158.9,200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+10&family=Jomhuria&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@200..800&family=Momo+Trust+Display&family=Oswald:wght@200..700&family=Overpass:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Prosto+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sigmar&family=Space+Grotesk:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<script defer src="main.js"></script></head>
+<body>
+    
+    <nav>
+<h1>todo.now</h1>
+
+<div class="project">
+    <span class="material-symbols-outlined">folder_open</span>
+<h2>Your Projects</h2>
+</div>
+
+<hr>
+
+<div class="list">
+<h3 class="first">Default</h3>
+</div>
+
+<div class="add">
+    <span class="material-symbols-outlined">post_add</span>
+    <h4>Add Project</h4>
+</div>
+
+    </nav>
+
+
+
+<dialog class="dia">
+<form action="" method="dialog" class="forproject">
+    <label for="title">Title</label>
+    <input type="text" name="" id="title">
+    <button class="btn">Submit</button>
+</form>
+</dialog>
+
+
+<dialog class="tododialog">
+<form action="" class="todoform">
+<label for="tit">Title</label>
+<input type="text" id="tit" required>
+<label for="desc">Description:</label>
+<input type="text" name="" id="desc">
+<label for="date">Due Date:</label>
+<input type="date" name="" id="date" required>
+
+<label for="prio">Priority:</label>
+<input list="prioopt" id="prio" required/>
+<datalist id="prioopt">
+  <option value="Important"></option>
+   <option value="Not so Important"></option>
+  <option value="Not Important"></option>
+</datalist>
+
+<button class="todosub">Submit</button>
+</form>
+</dialog>
+
+
+
+
+
+</body>
+</html>
